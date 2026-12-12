@@ -1,0 +1,27 @@
+# This repository publishes only the site, its checks and its workflow.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/index.html
+!/style.css
+!/work.js
+!/site.js
+!/ocean.js
+!/bundle.cjs
+!/publication.cjs
+!/publication.test.cjs
+!/.github/
+!/.github/workflows/
+!/.github/workflows/pages.yml
+!/assets/
+!/assets/axis.webp
+!/assets/buoy.webp
+!/assets/coast.webp
+!/assets/surface.webp
+!/assets/mark.svg
+!/assets/brush.woff
+!/assets/MaShanZheng-OFL.txt
+!/downloads/
+!/downloads/wave_axis.py
+!/downloads/wave_sample.csv
